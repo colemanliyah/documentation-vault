@@ -4,6 +4,7 @@ status: completed
 tags:
   - project
   - bam
+repo: https://github.com/colemanliyah/breath
 ---
 
 # Breath Activated Machines (BAM): breath as input
@@ -14,6 +15,7 @@ BAM is a series of physical experiences that use breath as input. A motion senso
 
 **Keywords:** Embodied Interaction, Wearables, IMU Sensing, Arduino, C++, Programmable Air
 **My role:** Coding (C++ in Arduino IDE) and prototyping
+**Repos:** [breath](https://github.com/colemanliyah/breath) (main) · [BAM](https://github.com/colemanliyah/BAM) (solo) · [Breathership](https://github.com/colemanliyah/Breathership) (duo)
 
 ## The series
 

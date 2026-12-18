@@ -5,7 +5,7 @@ tags:
   - project
   - bam
 parent: "[[Breath Activated Machines (BAM)]]"
-repo:
+repo: https://github.com/colemanliyah/BAM
 ---
 
 # Solo: Breath Activated Meditation Wearable
@@ -22,7 +22,7 @@ Part of [Breath Activated Machines (BAM)](../README.md) · Next: [Duo: Breathers
 
 | | |
 |---|---|
-| A calm, screen-free way to guide breathing and meditation. By reading the difference between pitch and roll from an IMU on the chest, the necklace tracks breathing in real time, and polarized goggles darken and brighten with each breath to guide the user through a timed meditation.<br><br>**Keywords:** Wearable, Arduino, Gyroscope/Accelerometer (IMU), C++ | **Team:** Brian Bishop, with help from Andre Lira, Christina Tang, Fabrizio Guccione, Audrey Oh and Jacob<br><br>**My role:** Coding (C++ in Arduino IDE) and prototyping<br><br>**Status:** Completed<br><br>**Data:** [Prototype sensor tests (sheet)](https://docs.google.com/spreadsheets/d/10YyqYhgZY3eV_7olyvVEMOhIgxpv4gNxOAGfyB8AQ_s) |
+| A calm, screen-free way to guide breathing and meditation. By reading the difference between pitch and roll from an IMU on the chest, the necklace tracks breathing in real time, and polarized goggles darken and brighten with each breath to guide the user through a timed meditation.<br><br>**Keywords:** Wearable, Arduino, Gyroscope/Accelerometer (IMU), C++ | **Team:** Brian Bishop, with help from Andre Lira, Christina Tang, Fabrizio Guccione, Audrey Oh and Jacob<br><br>**My role:** Coding (C++ in Arduino IDE) and prototyping<br><br>**Status:** Completed, [GitHub](https://github.com/colemanliyah/BAM)<br><br>**Data:** [Prototype sensor tests (sheet)](https://docs.google.com/spreadsheets/d/10YyqYhgZY3eV_7olyvVEMOhIgxpv4gNxOAGfyB8AQ_s) |
 
 ## Final Media
 

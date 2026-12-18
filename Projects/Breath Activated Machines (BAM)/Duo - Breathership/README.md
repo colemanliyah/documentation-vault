@@ -5,7 +5,7 @@ tags:
   - project
   - bam
 parent: "[[Breath Activated Machines (BAM)]]"
-repo:
+repo: https://github.com/colemanliyah/Breathership
 ---
 
 # Duo: Breathership Installation
@@ -22,7 +22,7 @@ Part of [Breath Activated Machines (BAM)](../README.md) · Previous: [Solo: Medi
 
 | | |
 |---|---|
-| Inspired by long-distance couples, friends and families. Building on the solo meditation wearable, two people each wear a breath sensor. When they breathe in sync, a shared balloon inflates; when they drift apart, it deflates. Synced pairs add their balloon to a growing "tree of Breatherships."<br><br>**Keywords:** Embodied Interaction, Microcontroller, IMU, C++, Programmable Air | **Team:** Brian Bishop, with help from Andre Lira, Christina Tang, Fabrizio Guccione, Audrey Oh and Avery<br><br>**My role:** Coding (C++ in Arduino IDE) and prototyping<br><br>**Status:** Completed, presented at the ITP Winter Show |
+| Inspired by long-distance couples, friends and families. Building on the solo meditation wearable, two people each wear a breath sensor. When they breathe in sync, a shared balloon inflates; when they drift apart, it deflates. Synced pairs add their balloon to a growing "tree of Breatherships."<br><br>**Keywords:** Embodied Interaction, Microcontroller, IMU, C++, Programmable Air | **Team:** Brian Bishop, with help from Andre Lira, Christina Tang, Fabrizio Guccione, Audrey Oh and Avery<br><br>**My role:** Coding (C++ in Arduino IDE) and prototyping<br><br>**Status:** Completed, [GitHub](https://github.com/colemanliyah/Breathership), presented at the ITP Winter Show |
 
 ## Final Media
 
@@ -159,10 +159,3 @@ Explored Bluetooth, Wi-Fi and wired communication between multiple microcontroll
 
 The first iteration was a solo meditation experience. The second connected two people through synchronized breathing. A third would expand to a **group-breathing landscape**.
 
-<details>
-<summary>More photos</summary>
-
-![](attachments/breathership-22.png)
-![](attachments/breathership-28.png)
-
-</details>
