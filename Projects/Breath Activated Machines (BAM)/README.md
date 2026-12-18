@@ -9,6 +9,8 @@ repo: https://github.com/colemanliyah/breath
 
 # Breath Activated Machines (BAM): breath as input
 
+![Breath Activated Machines](attachments/bam-thumbnail.jpg)
+
 ***What if your breath could be the input to your devices and interactive experiences?***
 
 | | |
