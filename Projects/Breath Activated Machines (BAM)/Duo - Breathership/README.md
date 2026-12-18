@@ -44,6 +44,10 @@ Part of [Breath Activated Machines (BAM)](../README.md) · Previous: [Solo: Medi
 
 *You never know how people will interact with your work!*
 
+| What people said |
+|---|
+| "I went into this feeling a little anxious and I left feeling so light. My partner's breath was grounding. I felt like she guided me into a calmer state."<br>"It's pretty incredible that you can induce intimacy & connection with a coded wooden box. Breath is life."<br>"Would be really powerful as a therapeutic exercise, especially in a hospital setting when patients are in distress and need a co-regulator."<br>"Really fun for close friends!"<br>"Should put a timer on it, so people can compare how in-sync they are with other people/couples."<br>"I love to take technology and produce emotion, cheers on tackling something intimate." |
+
 | Show feedback | | Placard |
 |---|---|---|
 | ![](attachments/breathership-33.png) | ![](attachments/breathership-34.png) | ![](attachments/breathership-35.png) |
