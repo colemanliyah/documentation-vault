@@ -29,6 +29,7 @@ Part of [Breath Activated Machines (BAM)](../README.md) · Next: [Duo: Breathers
 | | |
 |---|---|
 | ![](attachments/bam-wearable-11.gif) | ![](attachments/bam-wearable-12.png) |
+| ![](attachments/bam-wearable-14.jpg) | ![](attachments/bam-wearable-15.jpg) |
 
 **How a session works**
 1. The system calibrates to the user's breath.
