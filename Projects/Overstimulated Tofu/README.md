@@ -35,6 +35,8 @@ repo: https://github.com/colemanliyah/OverstimulatedTofu
 
 ## Playtesting + Reactions
 
+*Playtest used the first cube, with the scissor mechanism.*
+
 | | | |
 |---|---|---|
 | ![](attachments/overstimulated-tofu-41.png) | ![](attachments/overstimulated-tofu-42.png) | ![](attachments/overstimulated-tofu-43.png) |
@@ -64,11 +66,11 @@ Just like us, every living organism gets overstimulated. We set out to make a bi
 
 **Key decisions**
 1. [Adapt an existing mechanism](#1-kinetics) instead of building movement from scratch
-2. [Scissor actuator](#2-moving-walls-linear-actuators) over a 3D-printed gear actuator, with washers to fix friction
+2. [Scissor actuator](#2-moving-walls-linear-actuators) over a 3D-printed gear actuator, with washers to fix friction. This powered the first cube, which we playtested
 3. [Agar + glycerin + MCC + calcium chloride](#3-making-the-bioplastic) as the final material, kept in the fridge to control drying
 4. [Small mechanism + larger servo](#5-mechanism-fit-and-servo) for torque inside a small cube
 5. [LiDAR → ultrasonic](#6-assembly-and-interaction) for three distance-based behaviors
-6. [Rack-and-pinion, then a sliding mechanism](#7-final-continuation-three-cubes) when the scissor wouldn't scale down
+6. [Rack-and-pinion for the final version](#7-final-continuation-three-cubes), modeled in Fusion 360, when the scissor wouldn't scale down
 
 ## 1. Kinetics
 
@@ -208,8 +210,8 @@ I made a backup mold and set up the final one for the presentation. Logo by Beve
 
 **Mechanism: the scissor wasn't working.** Scaling a premade file kept breaking the tolerances and holes, and I didn't understand it well enough to build one from scratch, so I pivoted to something I could prototype and understand faster.
 
-- **Rack and pinion:** cardboard and laser-cut versions (reference: Hyunjoo Oh's Up-Down + Rack and Pinion), gear-based 3D files, and a Fusion 360 model. Problem: the box is 4.2 cm tall, and gears and racks need a lot of constrained space, so they were ineffective at that size.
-- **Sliding mechanism:** explored next.
+- **Explored:** cardboard and laser-cut rack and pinions (reference: Hyunjoo Oh's Up-Down + Rack and Pinion), premade gear-based 3D files, and a sliding mechanism. The box is only 4.2 cm tall, and off-the-shelf gear systems need more room than that.
+- **Final (chosen): rack and pinion.** I learned Fusion 360 and modeled my own rack and pinion to fit the box. This is the mechanism in the final version.
 
 ![](attachments/overstimulated-tofu-27.png)
 
