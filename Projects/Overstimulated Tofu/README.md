@@ -1,8 +1,11 @@
 ---
 title: Overstimulated Tofu (Bio-Cube)
 status: completed
-tags: [project, biofabrication, sustainable-design]
-portfolio: 
+tags:
+  - project
+  - biofabrication
+  - sustainable-design
+portfolio:
 repo: https://github.com/colemanliyah/OverstimulatedTofu
 ---
 
