@@ -42,8 +42,13 @@ Part of [Breath Activated Machines (BAM)](../README.md) · Next: [Duo: Breathers
 
 ## Feedback
 
-| What people said |
-|---|
+| What people said | Critique notes (feedback sheet) |
+|---|---|
+| "Can teach people how to breathe"<br>"Coding breathing patterns"<br>"It felt like the ability to meditate anywhere" | • Add a latch to the necklace for easier adjustment<br>• The room matters<br>• Sound and visual cues together teach the person when to breathe<br>• People shift in their chairs; better seating or a guided meditation could help<br>• The goggles' nose piece gets in the way<br>• The "coming back up" (lens brightening) is very helpful<br>• Guided meditation without another person: guiding your own meditation<br>• "The joy is in the journey" · "You can breathe through anything" |
+
+![Feedback sheet](attachments/bam-wearable-16.jpg)
+
+---|
 | "Can teach people how to breathe"<br>"Coding breathing patterns"<br>"It felt like the ability to meditate anywhere" |
 
 ---
