@@ -1,5 +1,5 @@
 ---
-title: AI Constrained by Environmental Energy
+title: AI Constrained by Renewable Energy
 status: completed
 tags:
   - project
@@ -10,7 +10,7 @@ portfolio:
 repo:
 ---
 
-# AI Constrained by Environmental Energy
+# AI Constrained by Renewable Energy
 
 ![Final enclosure](attachments/ai-energy-07.jpg)
 
