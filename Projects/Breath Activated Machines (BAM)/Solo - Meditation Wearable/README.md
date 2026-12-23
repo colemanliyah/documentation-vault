@@ -5,6 +5,7 @@ tags:
   - project
   - bam
 parent: "[[Breath Activated Machines (BAM)]]"
+portfolio: https://www.liyahcoleman.studio/
 repo: https://github.com/colemanliyah/BAM
 ---
 

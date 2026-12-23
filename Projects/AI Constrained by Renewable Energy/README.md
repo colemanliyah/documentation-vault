@@ -6,7 +6,7 @@ tags:
   - tinyml
   - solar
   - physical-computing
-portfolio:
+portfolio: https://www.liyahcoleman.studio/
 repo:
 ---
 

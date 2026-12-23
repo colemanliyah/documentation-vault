@@ -5,7 +5,7 @@ tags:
   - project
   - biofabrication
   - sustainable-design
-portfolio:
+portfolio: https://www.liyahcoleman.studio/
 repo: https://github.com/colemanliyah/OverstimulatedTofu
 ---
 
