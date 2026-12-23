@@ -19,7 +19,7 @@ repo: https://github.com/colemanliyah/LLM-TurtleBot-Agent
 
 ## Overview
 
-***What if you could tell a robot where to go by typing, and it worked out how to get there?***
+***What if you could talk to a robot without having to speak?***
 
 | | |
 |---|---|
