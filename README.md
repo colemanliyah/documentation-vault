@@ -26,3 +26,18 @@ Full documentation lives here. The [portfolio](https://www.liyahcoleman.studio/)
 </td>
 </tr>
 </table>
+
+## Project Archive
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="Project%20Archive/Kinetic%20Energy%20Operated%20Record%20Player/README.md"><img src="Project%20Archive/Kinetic%20Energy%20Operated%20Record%20Player/attachments/record-player-demo.gif" width="100%" alt="Kinetic Energy Operated Record Player"></a><br>
+<a href="Project%20Archive/Kinetic%20Energy%20Operated%20Record%20Player/README.md"><b>Kinetic Energy Operated Record Player</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="Project%20Archive/Playful%20Immersive%20Experiences/README.md"><img src="Project%20Archive/Playful%20Immersive%20Experiences/attachments/playful-demo.gif" width="100%" alt="Playful Immersive Experiences"></a><br>
+<a href="Project%20Archive/Playful%20Immersive%20Experiences/README.md"><b>Playful Immersive Experiences</b></a>
+</td>
+</tr>
+</table>
