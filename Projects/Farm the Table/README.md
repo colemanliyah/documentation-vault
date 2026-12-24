@@ -20,7 +20,7 @@ repo:
 
 | | |
 |---|---|
-| A multiplayer energy-harvesting game. Players tap piezo harvest pads to store enough energy to "grow" and harvest fruit. It runs without batteries or external power, and explores playful, tactile interaction through self-generated energy.<br><br>**Keywords:** Energy Harvesting, Circuitry, Piezos, Silicone Casting | **Team:** Self-initiated<br><br>**Status:** Completed<br><br>**Show:** NYC Resistor, June 13, 2026 |
+| A multiplayer energy-harvesting game. Players tap piezo harvest pads to store enough energy to "grow" and harvest fruit. It runs without batteries or external power, and explores playful, tactile interaction through self-generated energy.<br><br>**Keywords:** Energy Harvesting, Circuitry, Piezos, Silicone Casting | **Team:** Self-initiated<br><br>**Status:** Completed, presented at the NYC Resistor show (June 2026) |
 
 ## Final
 
