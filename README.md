@@ -25,6 +25,16 @@ Full documentation lives here. The [portfolio](https://www.liyahcoleman.studio/)
 <a href="Projects/AI%20Constrained%20by%20Renewable%20Energy/README.md"><b>AI Constrained by Renewable Energy</b></a>
 </td>
 </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="Projects/Farm%20the%20Table/README.md"><img src="Projects/Farm%20the%20Table/attachments/farm-the-table-thumbnail.gif" width="100%" alt="Farm the Table"></a><br>
+<a href="Projects/Farm%20the%20Table/README.md"><b>Farm the Table</b></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><img src="Projects/Rainbow%20Fish%20Reimagined/attachments/rainbow-fish-thumbnail.gif" width="100%" alt="Rainbow Fish Reimagined"></a><br>
+<a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><b>Rainbow Fish Reimagined</b></a>
+</td>
+</tr>
 </table>
 
 Smaller and earlier projects are in the [Project Archive](Projects/Project%20Archive/README.md).
