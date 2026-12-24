@@ -20,4 +20,10 @@ Smaller and earlier projects, each with its full process. The main projects are 
 <a href="Playful%20Immersive%20Experiences/README.md"><b>Playful Immersive Experiences</b></a><br>Interactive projection and sound exhibition
 </td>
 </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="Using%20AI%20to%20Predict%20Dream%20Recall/README.md"><img src="Using%20AI%20to%20Predict%20Dream%20Recall/attachments/dream-recall-thumbnail.png" width="100%" alt="Using AI to Predict Dream Recall"></a><br>
+<a href="Using%20AI%20to%20Predict%20Dream%20Recall/README.md"><b>Using AI to Predict Dream Recall</b></a><br>Training machine learning models on sleeping brain data
+</td>
+</tr>
 </table>
