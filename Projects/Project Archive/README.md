@@ -25,5 +25,9 @@ Smaller and earlier projects, each with its full process. The main projects are 
 <a href="Using%20AI%20to%20Predict%20Dream%20Recall/README.md"><img src="Using%20AI%20to%20Predict%20Dream%20Recall/attachments/dream-recall-thumbnail.png" width="100%" alt="Using AI to Predict Dream Recall"></a><br>
 <a href="Using%20AI%20to%20Predict%20Dream%20Recall/README.md"><b>Using AI to Predict Dream Recall</b></a><br>Training machine learning models on sleeping brain data
 </td>
+<td width="50%" align="center" valign="top">
+<a href="Cookie%20Thief/README.md"><img src="Cookie%20Thief/attachments/cookie-thief-thumbnail.gif" width="100%" alt="Cookie Thief"></a><br>
+<a href="Cookie%20Thief/README.md"><b>Cookie Thief</b></a><br>A dark pattern disguised as a subway game
+</td>
 </tr>
 </table>
