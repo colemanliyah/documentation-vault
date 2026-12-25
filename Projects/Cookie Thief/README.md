@@ -3,16 +3,17 @@ title: Cookie Thief
 status: completed
 tags:
   - project
-  - dark-patterns
-  - interaction-design
-  - game
+  - behavioral-psychology
+  - systems
+  - attention-economy
+  - play
 portfolio: https://www.liyahcoleman.studio/
 repo:
 ---
 
 # Cookie Thief
 
-***What if you gave away your data without ever noticing?***
+***What happens to boredom when every idle moment can be sold?***
 
 ![The three steps of the trap](attachments/cookie-thief-demo.gif)
 
@@ -22,9 +23,11 @@ repo:
 
 | | |
 |---|---|
-| A dark pattern disguised as a game. When the subway goes into a tunnel and your signal drops, the page turns into a mouse game, our take on the Chrome dinosaur game. While you tap, the page quietly reloads, and your next tap accepts the cookies.<br><br>**Audience:** people riding the subway home at the end of the day, when most of their attention is already spent.<br><br>**Keywords:** Dark Patterns, Interaction Design, Prototyping, User Testing | **Team:** Liyah Coleman and Amanda Zhang<br><br>**My role:** Concept, wireframes, web prototype and user testing<br><br>**Class:** Dark Patterns (DM-GY 9103)<br><br>**Status:** Completed, [play it](https://amanda.wiki/cookie-thief.html) |
+| A subway tunnel is one of the last places where you lose signal and have to be bored. Cookie Thief is a playful look at how systems get into that gap. The signal drops, a mouse game appears (our take on the Chrome dinosaur game), and you start tapping. While you play, the page quietly reloads, and your next tap gives away your data.<br><br>I made it to understand how habit, boredom and the spaces we move through shape what we do.<br><br>**Who it's about:** people riding the subway home at the end of the day, when most of their attention is already spent.<br><br>**Keywords:** Behavioral Psychology, Systems, Architecture, Attention Economy, Play | **Team:** Liyah Coleman and Amanda Zhang<br><br>**My role:** Concept, sketches, web prototype and playtesting<br><br>**Class:** Dark Patterns (DM-GY 9103)<br><br>**Status:** Completed, [play it](https://amanda.wiki/cookie-thief.html) |
 
 ## Final
+
+The trap works in three steps:
 
 1. **Addictive design:** the signal drops, and you start tapping to play.
 2. **Sneaking:** a thin blue bar reloads the page where you aren't looking.
@@ -39,18 +42,18 @@ repo:
 # Process
 
 **Key decisions**
-1. [Hide the pop-up in the flow](#1-goal) instead of interrupting it
-2. [Move from web to mobile](#3-from-web-to-mobile)
-3. [Keep a Reject button](#4-the-cookie-card), so there is technically a choice
-4. [Speed the game up](#5-speeding-up) as you play
+1. [Start from boredom](#1-boredom-as-an-opening), a moment people already fill by playing
+2. [Set it on the subway](#3-set-on-the-subway), where there's no signal and nothing to do
+3. [Keep a way to say no](#4-a-choice-that-habit-makes-first), so habit has something to beat
+4. [Speed the game up](#5-speeding-up), so the reflex comes before the thought
 
-## 1. Goal
+## 1. Boredom as an opening
 
-We started with around 30 ideas about coercion and learned behavior, from survey traps to subway ads, and picked the game because people already play when they're bored and waiting for wifi.
+We started with around 30 ideas about coercion and learned behavior, from survey traps to subway ads, and picked the game because people already play when they're bored and waiting for wifi. We wanted to see:
 
-- Build the pop-up into the game, so it never feels like an interruption
-- Retrain the habit from [pop-up] → [close the tab] to [pop-up] → [give us information]
-- Collect data from a moment of boredom, and hide it where nobody is looking
+- **Habit:** can [pop-up] → [close the tab] be retrained into [pop-up] → [give us information]?
+- **Attention:** what can happen in the parts of the page where nobody is looking?
+- **Boredom:** what can be taken from a moment that used to be empty?
 
 ## 2. Sketches and wireframes
 
@@ -66,21 +69,21 @@ We started with around 30 ideas about coercion and learned behavior, from survey
 
 **Feedback:** the class pointed us to WarioWare, where each micro-game trains one action. We took that and made the game's own tap the gesture we train, so the same tap lands on Accept.
 
-## 3. From web to mobile
+## 3. Set on the subway
 
-**Decision:** move to mobile. On the subway you're on your phone, and your thumb stays in one spot.
+**Decision:** move from web to mobile. In a tunnel there's no signal and nothing to do, so you reach for whatever is on your phone, and your thumb stays in one spot.
 
 | Web prototype | First mobile version |
 |---|---|
 | ![Web prototype](attachments/cookie-thief-web-prototype.gif) | <img src="attachments/cookie-thief-mobile-v1.png" width="260" alt="First mobile version"> |
 
-## 4. The cookie card
+## 4. A choice that habit makes first
 
 Amanda's first prototype had no way to reject the cookies.
 
 **Decision:** add a choice, then make it hard to use. Reject is small and stays in the corner. Accept is big and moves to wherever you last tapped.
 
-We also mocked up an honest version, to show that the design is what does the work.
+We also mocked up an honest version. It's the same game, so the difference shows how much the setup decides for you.
 
 | Trap | Honest: you choose to reload | Honest: equal buttons |
 |---|---|---|
@@ -92,7 +95,7 @@ At a steady speed, there was a beat between taps, and in that beat 40% of tester
 
 **Decision:** speed the game up gradually. By the time the card appears, the thumb is already moving.
 
-## 6. User testing
+## 6. Playtesting
 
 ![Three user tests](attachments/cookie-thief-user-tests.gif)
 
