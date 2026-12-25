@@ -3,7 +3,6 @@ title: Cookie Thief
 status: completed
 tags:
   - project
-  - archive
   - dark-patterns
   - interaction-design
   - game

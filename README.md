@@ -35,6 +35,12 @@ Full documentation lives here. The [portfolio](https://www.liyahcoleman.studio/)
 <a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><b>Rainbow Fish Reimagined</b></a>
 </td>
 </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="Projects/Cookie%20Thief/README.md"><img src="Projects/Cookie%20Thief/attachments/cookie-thief-thumbnail.gif" width="100%" alt="Cookie Thief"></a><br>
+<a href="Projects/Cookie%20Thief/README.md"><b>Cookie Thief</b></a>
+</td>
+</tr>
 </table>
 
 Smaller and earlier projects are in the [Project Archive](Projects/Project%20Archive/README.md).
