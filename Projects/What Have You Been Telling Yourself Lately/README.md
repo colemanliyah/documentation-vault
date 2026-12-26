@@ -23,7 +23,7 @@ repo:
 
 | | |
 |---|---|
-| An interactive sound piece that turns your internal dialogue into a chant. You answer the question, or say anything you like, and your voice plays back while the words slowly dissolve into a low drone.<br><br>I communicate best in stillness, and I get there through chanting and meditation, when words dissolve. Here the words matter less than letting them go.<br><br>**Solo:** your words dissolve into a chant.<br><br>**Collective:** everyone's voices dissolve into one.<br><br>**Keywords:** Sound, Voice, Chanting, Resonance, Soft Circuits | **Team:** Liyah Coleman<br><br>**My role:** Concept, sound design, code, electronics and fabrication<br><br>**Class:** Project Development Studio<br><br>**Status:** In progress, accepted into the "Shades" open call. Now making the audio interface as a textile. |
+| An interactive sound piece that turns your internal dialogue into a chant. You answer the question, or say anything you like, and your voice plays back while the words slowly dissolve into a low drone. You experience it alone, but you can add your voice to a collective chant with the people who came before you.<br><br>I communicate best in stillness, and I get there through chanting and meditation, when words dissolve. Here the words matter less than letting them go.<br><br>**Solo:** your words dissolve into a chant.<br><br>**Collective:** everyone's voices dissolve into one.<br><br>**Keywords:** Sound, Voice, Chanting, Resonance, Soft Circuits | **Team:** Liyah Coleman<br><br>**My role:** Concept, sound design, code, electronics and fabrication<br><br>**Class:** Project Development Studio<br><br>**Status:** In progress, accepted into the "Shades" open call. Now making the audio interface as a textile. |
 
 ## Final
 
@@ -107,11 +107,13 @@ The piece is about the sound. The interface helps communicate it and drives the 
 
 ## 6. A textile interface (work in progress)
 
-**Decision:** make the interface a textile. I wanted something soft to rest your hands on, and it fits best with paying homage to chanting.
+**Decision:** make the interface a blanket, because buttons alone couldn't tell this story. The material carries the mood: delicate, soft, eternal and subtle. Touch becomes the way you enter reflection, which pays homage to chanting.
 
-I'm making it now: a blanket or quilt with a soft circuit inside, to replace the box. I'm working out how to join conductive fabric, conductive thread and silicone wire so it's secure, and how to layer it.
+I'm embroidering the hands now, with a soft circuit going underneath. I'm working out how to join conductive fabric, conductive thread and silicone wire so it's secure, and how to layer it.
 
-![Soft circuit sketches](attachments/yourself-sketch-soft-circuit.jpg)
+| Soft circuit sketches | Embroidery test |
+|---|---|
+| ![Soft circuit sketches](attachments/yourself-sketch-soft-circuit.jpg) | ![Embroidered hand with the words Back of Left Hand to Record](attachments/yourself-embroidery.jpg) |
 
 ## Challenges
 
