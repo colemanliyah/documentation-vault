@@ -31,14 +31,14 @@ Full documentation lives here. The [portfolio](https://www.liyahcoleman.studio/)
 <a href="Projects/Farm%20the%20Table/README.md"><b>Farm the Table</b></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><img src="Projects/Rainbow%20Fish%20Reimagined/attachments/rainbow-fish-thumbnail.gif" width="100%" alt="Rainbow Fish Reimagined"></a><br>
-<a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><b>Rainbow Fish Reimagined</b></a>
+<a href="Projects/Cookie%20Thief/README.md"><img src="Projects/Cookie%20Thief/attachments/cookie-thief-thumbnail.gif" width="100%" alt="Cookie Thief"></a><br>
+<a href="Projects/Cookie%20Thief/README.md"><b>Cookie Thief</b></a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="Projects/Cookie%20Thief/README.md"><img src="Projects/Cookie%20Thief/attachments/cookie-thief-thumbnail.gif" width="100%" alt="Cookie Thief"></a><br>
-<a href="Projects/Cookie%20Thief/README.md"><b>Cookie Thief</b></a>
+<a href="Projects/What%20Have%20You%20Been%20Telling%20Yourself%20Lately/README.md"><img src="Projects/What%20Have%20You%20Been%20Telling%20Yourself%20Lately/attachments/yourself-thumbnail.jpg" width="100%" alt="What Have You Been Telling Yourself Lately?"></a><br>
+<a href="Projects/What%20Have%20You%20Been%20Telling%20Yourself%20Lately/README.md"><b>What Have You Been Telling Yourself Lately?</b></a>
 </td>
 </tr>
 </table>
