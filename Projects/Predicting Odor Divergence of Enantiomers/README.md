@@ -15,7 +15,7 @@ repo: https://github.com/colemanliyah/enantiomerlist
 
 ***How can we predict the odor divergence of enantiomers?***
 
-![Presenting the poster](attachments/enantiomers-thumbnail.jpg)
+![Tutorial cover page](attachments/enantiomers-thumbnail.png)
 
 **Contents:** [Overview](#overview) · [Final](#final) · [Process](#process) · [Challenges](#challenges) · [Learnings + Future](#learnings--future)
 

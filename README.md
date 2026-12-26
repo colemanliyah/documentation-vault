@@ -41,7 +41,7 @@ Full documentation lives here. The [portfolio](https://www.liyahcoleman.studio/)
 <a href="Projects/What%20Have%20You%20Been%20Telling%20Yourself%20Lately/README.md"><b>What Have You Been Telling Yourself Lately?</b></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="Projects/Predicting%20Odor%20Divergence%20of%20Enantiomers/README.md"><img src="Projects/Predicting%20Odor%20Divergence%20of%20Enantiomers/attachments/enantiomers-thumbnail.jpg" width="100%" alt="Predicting Odor Divergence of Enantiomers"></a><br>
+<a href="Projects/Predicting%20Odor%20Divergence%20of%20Enantiomers/README.md"><img src="Projects/Predicting%20Odor%20Divergence%20of%20Enantiomers/attachments/enantiomers-thumbnail.png" width="100%" alt="Predicting Odor Divergence of Enantiomers"></a><br>
 <a href="Projects/Predicting%20Odor%20Divergence%20of%20Enantiomers/README.md"><b>Predicting Odor Divergence of Enantiomers</b></a>
 </td>
 </tr>
