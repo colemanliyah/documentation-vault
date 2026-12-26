@@ -23,7 +23,7 @@ repo:
 
 | | |
 |---|---|
-| An interactive sound piece that turns your internal dialogue into a chant. You answer the question, or say anything you like, and your voice plays back while the words slowly dissolve into a low drone.<br><br>I communicate best in stillness, and I get there through chanting and meditation, when words dissolve. Here the words matter less than letting them go.<br><br>**Solo:** your words dissolve into a chant.<br><br>**Collective:** everyone's voices dissolve into one.<br><br>**Keywords:** Sound, Voice, Chanting, Resonance, Stillness, Soft Circuits | **Team:** Liyah Coleman<br><br>**My role:** Concept, sound design, code, electronics and fabrication<br><br>**Class:** Project Development Studio<br><br>**Status:** In progress, accepted into the "Shades" open call. Now making the audio interface as a textile. |
+| An interactive sound piece that turns your internal dialogue into a chant. You answer the question, or say anything you like, and your voice plays back while the words slowly dissolve into a low drone.<br><br>I communicate best in stillness, and I get there through chanting and meditation, when words dissolve. Here the words matter less than letting them go.<br><br>**Solo:** your words dissolve into a chant.<br><br>**Collective:** everyone's voices dissolve into one.<br><br>**Keywords:** Sound, Voice, Chanting, Resonance, Soft Circuits | **Team:** Liyah Coleman<br><br>**My role:** Concept, sound design, code, electronics and fabrication<br><br>**Class:** Project Development Studio<br><br>**Status:** In progress, accepted into the "Shades" open call. Now making the audio interface as a textile. |
 
 ## Final
 
