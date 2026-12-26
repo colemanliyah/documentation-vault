@@ -29,13 +29,9 @@ repo:
 
 **Listen:** [the collective chant](attachments/yourself-collective-chant.mp3) (59 seconds, best with headphones and closed eyes)
 
-You rest the backs of your hands on the piece, palms up, the way you might in meditation.
+The instruction poster, made in Illustrator, sits above the piece:
 
-| Record | Listen | Add |
-|---|---|---|
-| Rest the back of your left hand. Lift it to stop, and your voice plays back. | Rest both hands to hear the collective. | Rest the back of your right hand to add your recording. |
-
-![Instruction card](attachments/yourself-instructions.jpg)
+![Instruction poster: record, listen, add](attachments/yourself-instructions.jpg)
 
 | The setup | Hands in place | Listening |
 |---|---|---|
@@ -50,6 +46,7 @@ You rest the backs of your hands on the piece, palms up, the way you might in me
 2. [Let the voice sink](#2-how-a-voice-becomes-a-chant), so you hear the words go
 3. [Keep almost nothing](#3-what-gets-kept), so people can speak freely
 4. [Use the hands](#5-designing-the-interface), so it needs very little explaining
+5. [Make it soft](#6-a-textile-interface-work-in-progress), a textile that fits the tradition of chanting (work in progress)
 
 ## 1. From speech to chant
 
@@ -95,7 +92,7 @@ People also described it as nostalgic, unsettling, and like being sucked into th
 
 ## 5. Designing the interface
 
-The sound was working, so I redesigned the interface to feel less like a prototype. I wanted it to pay homage to the tradition of chanting without becoming the whole piece.
+The piece is about the sound. The interface helps communicate it and drives the experience, so I looked at how people chant.
 
 | Breath | Closing the eyes | Hands in the lap |
 |---|---|---|
@@ -108,16 +105,18 @@ The sound was working, so I redesigned the interface to feel less like a prototy
 |---|---|
 | ![Cardboard hands on the box](attachments/yourself-build-hands.jpg) | ![The interface next to a sewing machine](attachments/yourself-build-sewing.jpg) |
 
-## 6. In progress: a textile interface
+## 6. A textile interface (work in progress)
 
-The next version replaces the box with a blanket or quilt that has a soft circuit inside. I'm working out how to join conductive fabric, conductive thread and silicone wire so it's secure, and how to layer it.
+**Decision:** make the interface a textile. I wanted something soft to rest your hands on, and it fits best with paying homage to chanting.
+
+I'm making it now: a blanket or quilt with a soft circuit inside, to replace the box. I'm working out how to join conductive fabric, conductive thread and silicone wire so it's secure, and how to layer it.
 
 ![Soft circuit sketches](attachments/yourself-sketch-soft-circuit.jpg)
 
 ## Challenges
 
 - **Making an inner feeling audible.** Resonance is felt in the body, and I didn't want an invasive sensor. Chanting gave me a way to suggest it with sound alone.
-- **Enough instruction, but not too much.** People wanted a title and some onboarding, so the final has one small card.
+- **Enough instruction, but not too much.** People wanted a title and some onboarding, so everything is on one small poster.
 
 ## Future
 
