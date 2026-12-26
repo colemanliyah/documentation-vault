@@ -48,9 +48,33 @@ The instruction poster, made in Illustrator, sits above the piece:
 4. [Use the hands](#5-designing-the-interface), so it needs very little explaining
 5. [Make it soft](#6-a-textile-interface-work-in-progress), a textile that fits the tradition of chanting (work in progress)
 
+## Where it started: Phonetic Portrait
+
+*An earlier project, 2025. I worked on the idea and the code, with Kassia Kang as my teammate.* [Code](https://github.com/colemanliyah/phonetic-portrait)
+
+I've long felt that words carry distinct vibrations. *War* resonates differently than *clouds*. That made me wonder whether our inner dialogue, or the poetry we write, has a sonic character of its own, even as it shifts across cultures and languages.
+
+Phonetic Portrait turned spoken language into music by listening to how words are built instead of what they mean. I made it in p5.js with speech recognition.
+
+**Version 1: samples.** Each word is split into vowels and consonants. The share of consonants picks the audio sample, and the vowels build up over time to change the pace. The longer you speak, the more the soundscape evolves. [Watch the first playtest](attachments/phonetic-portrait-demo-1.mp4) (57 seconds)
+
+**Version 2: oscillators.** I wanted the words themselves to make the sound. Letters are grouped by type, such as vowels, plosives and nasals, and each group gets an estimated frequency and length. The average for each word becomes a note in the C major pentatonic scale, so it always stays in harmony. [Watch the second playtest](attachments/phonetic-portrait-demo-2.mp4) (7 seconds)
+
+| Notes for version 1 | Notes for version 2 |
+|---|---|
+| ![Notebook pages on frequency, vowels and consonants](attachments/phonetic-portrait-notes-1.jpg) | ![Notebook pages on waves, chords and prompts](attachments/phonetic-portrait-notes-2.jpg) |
+
+**What I learned:** I had never used oscillators or envelopes, so I combined three by trial and error. The result felt too electronic, and I wanted the sound to stay rooted in the words. Feedback helped me see there was nothing wrong with using samples.
+
+**Next:** I planned a phone booth with headphones and a microphone, where people could speak to themselves and sink into the sound.
+
+| Booth sketch | Booth mockup |
+|---|---|
+| ![Sketch of the booth with side panels, computer and podium](attachments/phonetic-portrait-booth-sketch.jpg) | ![Mockup with a screen, microphone and headphones](attachments/phonetic-portrait-booth-mockup.jpg) |
+
 ## 1. From speech to chant
 
-The project began as a phonetic phone booth that translated the sounds of speech into a sound collage. People told me it felt like sound to sound, without the feeling of resonance. A later version with a mirror distracted people, because they waited for something to appear, while the music was the strongest part.
+The phone booth translated the sounds of speech into a sound collage. People told me it felt like sound to sound, without the feeling of resonance. A later version with a mirror distracted people, because they waited for something to appear, while the music was the strongest part.
 
 **Decision:** drop the visuals and work with chanting itself: low tones, repetition and time.
 
