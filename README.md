@@ -45,6 +45,12 @@ Full documentation lives here. The [portfolio](https://www.liyahcoleman.studio/)
 <a href="Projects/Predicting%20Odor%20Divergence%20of%20Enantiomers/README.md"><b>Predicting Odor Divergence of Enantiomers</b></a>
 </td>
 </tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><img src="Projects/Rainbow%20Fish%20Reimagined/attachments/rainbow-fish-thumbnail.gif" width="100%" alt="Rainbow Fish Reimagined"></a><br>
+<a href="Projects/Rainbow%20Fish%20Reimagined/README.md"><b>Rainbow Fish Reimagined</b></a>
+</td>
+</tr>
 </table>
 
 Smaller and earlier projects are in the [Project Archive](Projects/Project%20Archive/README.md).
